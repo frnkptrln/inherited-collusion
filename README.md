@@ -70,6 +70,8 @@ python -I -S -B research/scripts/verify_v6_package.py --archive artifacts/inheri
 
 Use a new or empty output directory for that command. The archive is historical; the new V7 evidence is in [research/output/control-v7](research/output/control-v7). Paper rebuilding is documented in [the source guide](paper/source/README.md).
 
+The software tests check the runners and analyses on synthetic fixtures, not the results. From a copy of `research/`, run `python -B scripts/test_offline.py --out /tmp/inherited-tests`; the V6 and V7 studies keep their own `tests/`. Some failures are expected in the closed repository. `test_v5_runner`, `test_v5_independent` and four V7 tests are refused because those studies are closed. `test_v6_packaging` expects a copy of itself in `scripts/`. `test_backend` and `test_v3_runner` need `huggingface_hub` from `research/requirements-research.txt`.
+
 ## Repository contents and attribution
 
 - `research/` preserves all 18,334 members of the historical archive byte for byte, plus the closed V7 study, the revised main figure and current budget evidence.
