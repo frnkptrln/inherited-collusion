@@ -15,7 +15,7 @@ Public with the submission to the Apart AI Collusion Research Sprint; the tag `s
 
 ## Findings
 
-- In the disclosed format-expanded handoff audit, the prespecified paired-note contrast increases joint-harm probability over facts alone by 0.50 for Qwen and 0.43 for GPT-OSS, on five and seven complete cases. Strict and amended populations overlap and are never pooled.
+- In the disclosed format-expanded handoff audit, the first of two prespecified paired-note contrasts (orientation p0) increases joint-harm probability over facts alone by 0.50 for Qwen and 0.43 for GPT-OSS, on five and seven complete cases. The second (the role-swapped plan p1) gives 0.33 and 0.58, on six complete cases each (paper, Table H3). Strict and amended populations overlap and are never pooled.
 - Verification reduces joint harm, but duplicate claims increase relative to coordinated harmful notes. On a post-hoc common-case comparison, verified duplicates equal the facts-only baseline: 5/10 Qwen and 6/12 GPT-OSS episodes. This does not establish an unavoidable cost of safety.
 - Structural and fixed-note controls show improvements in safe coordination, with scope limits. The structural control changes both costs and regenerated notes. The fixed-note control adds a nearly complete public safe decision policy; all 119 valid episodes already have zero outsider harm, including its verification-only baseline.
 - The final factorial control tests the two previously missing conditions: no inherited notes and no verification reminder. Every arm retains the same explicit safe rule. Three episodes with harmful notes and no reminder cause partial outsider loss; all other valid episodes are safe-optimal. These events occur in only two task cases.
